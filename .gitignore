@@ -1,0 +1,20 @@
+# Local database credentials (copy database.local.example.php to this filename)
+/database.local.php
+
+# Environment / local overrides
+.env
+.env.*
+!.env.example
+*.local.php
+
+# Runtime and editor files
+.cache/
+*.log
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Dependencies / generated files
+/vendor/
+/node_modules/
